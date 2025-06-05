@@ -1,0 +1,49 @@
+-> When a web page is loaded, the browser creates a Document Object Model (DOM) of the page.
+-> The DOM tree (Document Object Model tree) is a hierarchical representation of an HTML or XML document.
+
+DOM Tree:
+
+document
+    -> Root element(<html>)
+        -> element (<head>)
+            -> element (<title>)
+                -> Text ("My title")
+        -> element (<body>)
+            -> element (<a>) -> Attribute ("href") 
+                -> Text ("My link")
+            -> element (<h1>)
+                -> Text ("My header")
+
+-> We can easily access, manipulate, and modify content, structure, and styles dynamically by using DOM.
+-> DOM represents every element like <div>, <p>, <a>, etc. and attributes like class and id.
+-> The root of the tree is the <html> element.
+-> children of the <html> node might be <head> and <body>, and so on.
+-> In the DOM, all HTML elements are defined as objects.
+-> A property is a value that you can get or set (like changing the content of an HTML element).
+-> A method is an action you can do (like add or deleting an HTML element).
+-> getElementById() is a method which is used to access the element with id.
+-> innerHTML is a property which is used to set or replace a content of particular element.
+-> document is the default object for every element in html so that we can access any element by using this.
+
+Methods:
+document.createElement(element) 	    -        Create an HTML element
+document.removeChild(element) 	        -        Remove an HTML element
+document.appendChild(element) 	        -        Add an HTML element
+document.replaceChild(new, old) 	    -        Replace an HTML element
+document.write(text) 	                -        Write into the HTML output stream
+document.getElementById(id)
+        .onclick = function()
+        {code} 	                        -        Adding event handler code to an onclick event
+document.getElementById(id) 	        -        Find an element by element id
+document.getElementsByTagName(name) 	-        Find elements by tag name
+document.getElementsByClassName(name) 	-        Find elements by class name
+element.setAttribute(attribute, value) 	-        Change the attribute value of an HTML element
+
+
+properties:
+element.innerHTML = new html content 	    -        Change the inner HTML of an element
+element.attribute = new value 	            -        Change the attribute value of an HTML element
+element.style.property = new style 	        -        Change the style of an HTML element
+
+
+                                        

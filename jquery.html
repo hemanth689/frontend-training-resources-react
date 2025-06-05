@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>jQuery</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="title">Hello, World!</h1>
+    <p class="intro">This is the first paragraph.</p>
+    <p>This is another paragraph.</p>
+    <button id="btn">Click Me</button>
+
+    <script>
+        // ID Selector
+        $('#title').text('Welcome to jQuery!');
+
+        // Class Selector
+        $('.intro').addClass('highlight');
+
+        // Element Selector
+        $('p').append(' Appending data');
+
+        // Event handling with selectors
+        $('#btn').click(function () {
+            alert('Button was clicked!');
+        });
+    </script>
+
+</body>
+
+</html>

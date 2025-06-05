@@ -1,0 +1,30 @@
+Frontend (Client Side)
+
+-> Frontend is the part of the website or app that we see and interact with directly.
+-> It includes things like buttons, text, images, forms, layouts, etc.
+-> Whatever we click, scroll, or type into — these are all frontend.
+-> It's built using languages like HTML, CSS, and JavaScript.
+-> Frontend runs in the browser. Frontend is what the user sees.
+
+Example:
+When you visit Amazon, the product listings, search bar, cart icon — all these are frontend.
+
+Need for frontend?
+-> User Interaction:
+    -> The front-end is the bridge between the user and the system. 
+    -> It enables users to click buttons, fill forms, navigate pages, to see real time updates.
+-> Visual representation:
+    -> It determines how data looks, not just what it is. 
+    -> A well-designed front-end improves usability, accessibility and user satisfaction.
+-> Performance and Responsiveness
+    -> Front-end code (HTML, CSS, JavaScript) ensures the site loads quickly.
+    -> And works on mobile devices, and responds smoothly to user actions.
+-> Client-side Logic:
+    -> Modern front-ends do more than display data they handle logic like
+    -> Form validation, Dynamic content rendering, Filtering and searching, Saving data temporarily (e.g., in localStorage).
+-> Communication with Back-end:
+    -> The front-end uses APIs (like REST or GraphQL).
+    -> To send user data to the server.
+    -> To fetch and display information.
+    -> To update content without reloading the page (using AJAX or fetch).
+

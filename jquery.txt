@@ -1,0 +1,51 @@
+-> jQuery is a lightweight, "write less, do more", JavaScript library.
+-> The purpose of jQuery is to make it much easier to use JavaScript on your website.
+-> jQuery takes a lot of common tasks that require many lines of JavaScript code to accomplish.
+-> and wraps them into methods that you can call with a single line of code.
+-> jQuery also simplifies a lot of the complicated things from JavaScript, like AJAX calls and DOM manipulation.
+-> There are two ways to using jquery.
+    -> Download the jQuery library from jQuery.com -> place file path in script tag in the head section.
+    -> Include jQuery from a CDN, like Google (without downloading).
+-> Basic syntax is: $(selector).action()
+-> $ sign to define access jquery.
+-> (selector) to find or query html element.
+-> action() to perform on the html element.
+
+Examples:
+    -> $(this).hide() - hides the current element.
+    -> $("p").hide() - hides all <p> elements.
+    -> $(".test").hide() - hides all elements with class="test".
+    -> $("#test").hide() - hides the element with id="test".
+
+Uses Of jQuery :
+-> DOM Manipulation:
+    -> jquery makes it easier to modify and interact with Document Object Model (DOM).
+    -> Instead of writing verbose native JavaScript, we can perform complex operations with concise methods.
+    -> $('p').text('New text for every paragraph!');
+    -> This will set this content to all p tag elements.
+
+-> Event Handling:
+    -> jQuery provides a simple interface for binding event handlers to elements.
+    -> Example:
+    $('button').click(function() {
+        alert('Button clicked!');
+    });
+
+-> Animations and Effects:
+    -> The library includes built-in animation functions.
+    -> To creating smooth transitions and visual effects.
+    -> These include fading elements in or out, creating slideshows, and animating CSS properties.
+    -> Example: $('div').fadeOut('slow');
+
+-> AJAX integrations:
+    -> jQuery simplifies AJAX calls, allowing developers to load data from servers without refreshing the entire page. 
+    -> This enables the creation of more interactive and dynamic web applications.
+    -> Example:
+    $.ajax({
+        url: 'data.json',
+        method: 'GET',
+        success: function(data) {
+            console.log('Data received:', data);
+        }
+    });
+

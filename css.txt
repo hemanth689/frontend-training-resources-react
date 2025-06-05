@@ -1,0 +1,35 @@
+-> In HTML and CSS, elements are typically either inline or block by default. 
+-> This classification affects how they behave in layout and styling.
+
+Block Elements:
+    -> It take up the full width of their parent container (even if the content is small).
+    -> It always start on a new line.
+    -> It can contain other block or inline elements.
+    -> some common block elements are <div>, <p>, <h1> to <h6>, <ul>, <li>, <section>, <article>, <form>, <table>.
+    -> Example:
+    <p>This is a paragraph.</p>
+    <div>This is a div.</div>
+    -> These will appear on separate lines, one below the other.
+
+Inline Elements:
+    -> It only take up as much width as necessary.
+    -> It does not start on a new line.
+    -> it cannot contain block elements (only text or other inline elements).
+    -> some common inline elements are <span>, <a>, <strong>, <em>, <img>, <label>, <input>.
+    -> Example:
+    <p>This is <span>inline</span> text.</p>
+    -> We can't write block element inside inline element.
+
+-> we can change an element’s behavior using the display property:
+-> we can change inline to block or block to inline element.
+CSS:
+    span {
+        display: block; // Now it behaves like a block element.
+    }
+    div {
+        display: inline; // Now it behaves like inline.
+    }
+
+
+
+

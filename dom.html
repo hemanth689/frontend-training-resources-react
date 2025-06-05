@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>DOM Tree</title>
+</head>
+
+<body>
+    <h1 id="main">Welcome</h1>
+    <p class="para">This is a <strong>simple</strong> page.</p>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+    <p id="p1"></p>
+</body>
+<script>
+    // Selecting nodes
+    const title = document.getElementById('main');
+    const paragraph = document.querySelector('.para');
+    const listItems = document.querySelectorAll('li');
+
+    // Modifying content
+    title.textContent = 'Hello, DOM!';
+    paragraph.style.color = 'blue';
+
+    // Adding a new element
+    const newItem = document.createElement('li');
+    newItem.textContent = 'Item 3';
+    document.querySelector('ul').appendChild(newItem);
+
+    // Event handling
+    document.querySelector('h1').addEventListener('click', () => {
+        alert('Title clicked!');
+    });
+
+    // Traversing
+    const ul = document.querySelector('ul');
+    const firstLi = ul.firstElementChild;
+    const secondLi = firstLi.nextElementSibling;
+    const thirdLi = secondLi.nextElementSibling;
+
+    document.getElementById('p1').innerHTML = thirdLi.textContent;   // Will assign "Item 3"
+
+</script>
+
+</html>
