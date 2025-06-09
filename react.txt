@@ -1,0 +1,53 @@
+-> React is a JavaScript library created by Facebook.
+-> It is a User Interface (UI) library.
+-> It is a tool for building UI components.
+-> It is a component based JavaScript library used to build dynamic and interactive user interfaces.
+-> Easy to create single page applications with react.
+-> It uses a virtual DOM for faster updates.
+
+-> Inorder to create react app and run this app directly in browser without build step we need these in our app.
+<!-- Load React API -->
+<script src= "https://unpkg.com/react@16/umd/react.production.min.js"></script>
+<!-- Load React DOM-->
+<script src= "https://unpkg.com/react-dom@16/umd/react-dom.production.min.js"></script>
+<!-- Load Babel Compiler -->
+<script src="https://unpkg.com/babel-standalone@6.15.0/babel.min.js"></script>
+
+-> React and ReactDOM provides the core React functionality and allow rendering components to the DOM.
+-> Babel is used to compile JSX into browser compatible JavaScript.
+-> The method ReactDom.render() is used to render (display) HTML elements.
+
+-> React is most demanding JavaScript library because it has a lot of features which makes it faster and production ready.
+Key Concepts:
+-> Virtual DOM  ->   react uses a light-weight copy of DOM to update the changes.
+-> Component-Based Architecture ->   where User Interface(UI) broken down into reusable components.
+-> JSX  ->   react uses jsx syntax extension that allows developers to write HTML inside JavaScript.
+-> One way data binding ->   data flows in a single direction from parent components to child components via props.
+-> State Management ->   react manages component state efficiently by using useState hook or this.state.
+    -> useState hook is for functional components and this.state for class components.
+    -> State allows dynamic updates without reloading the page.
+-> React Hooks ->   it allows functional components to use state and lifecycle features without need of class components.
+    common hooks:
+    -> useState : for managing local state.
+    -> useEffect : for handling side effects like API calls.
+    -> useContext : for global state management.
+-> React Router   ->   used for managing navigation in single page applications and it enables dynamic routing.
+
+Example:
+
+//import react to create components and use JSX.
+import React from 'react';
+
+//it is functional component.
+function App() {
+    //returns jsx that represents UI.
+  return (
+    <div>
+      <h1>Hello, World!</h1>
+    </div>
+  );
+}
+
+//exports the app component so that we can use anywhere.
+export default App;
+

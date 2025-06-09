@@ -1,0 +1,75 @@
+Functional Components:
+-> A JavaScript function that returns JSX code.
+-> It can manage state using hooks like useState, useEffect etc.
+-> It handles user interactions, API calls, and more.
+-> It is used for most modern React code, clean and simple components, everything from buttons to full pages.
+Example:
+function Greeting(props) {
+  return <h1>Hello, {props.name}!</h1>;
+}
+
+Class Components:
+-> These are ES6 classes that extend from React.Component.
+-> They have lifecycle methods, which allow for more complex behavior.
+-> Class components can manage their own state and update it.
+-> Before hooks, this was the only way to use state. Mostly used in Older React apps.
+-> Lifecycle methods includes methods like componentDidMount, componentDidUpdate, etc.
+Example:
+class Greeting extends React.Component {
+  render() {
+    return <h1>Hello, {this.props.name}!</h1>;
+  }
+}
+
+Presentational Components (Dumb):
+-> A component that focuses only on UI, not logic.
+-> It displays props passed to it.
+-> It doesn’t have its own state (usually).
+-> It has no side effects or business logic.
+Example:
+function UserCard({ name, age }) {
+  return <p>{name} is {age} years old.</p>;
+}
+
+Container Components (Smart):
+-> A component that handles logic, state, and data fetching.
+-> It fetches data and it contains state and logic.
+-> It passes data to child/presentational components.
+-> It is used for managing application logic separately from UI.
+Example:
+function UserContainer() {
+  const [user, setUser] = useState({ name: "Hemanth", age: 23 });
+
+  return <UserCard name={user.name} age={user.age} />;
+}
+
+Higher Order Components:
+-> A function that takes a component and returns a new component with enhanced functionality.
+-> It is used for wrapping components with additional logic.
+-> withLoading() is called to wrap a new component.
+Example:
+function withLoading(WrappedComponent) {
+  return function EnhancedComponent({ isLoading, ...props }) {
+    if (isLoading) return <p>Loading...</p>;
+    return <WrappedComponent {...props} />;
+  };
+}
+
+Pure Components:
+-> A component that automatically avoids unnecessary re-renders if props/state haven’t changed.
+-> It improves performance and only re-renders when needed.
+Example:
+class MyComponent extends React.PureComponent {
+  render() {
+    return <h1>{this.props.name}</h1>;
+  }
+}
+
+Memoized Components:
+-> A component wrapped with React.memo() to avoid re-rendering when props haven’t changed.
+-> It is similar to PureComponent. Memoized is a functional component.
+-> It is used for performance optimization.
+Example:
+const Greeting = React.memo(function Greeting({ name }) {
+  return <h1>Hello, {name}</h1>;
+});

@@ -1,0 +1,56 @@
+-> The main difference is based on how they interact with DOM when update occurs.
+
+JQuery:
+-> JQuery directly selects and updates elements using selectors like
+$('.element').text('Hello, Good Morning.');
+
+-> we select elements using $().
+-> Then we change or add stuff directly (like .text(), .css(), .hide(), .append(), etc).
+-> jQuery talks to the real DOM every time you do something.
+
+problem:
+-> If our page gets big and complex, direct manipulation can become hard to manage.
+-> especially with updates and changes happening in different places.
+
+Simple demo:
+-> I want to change the text into Hello, Kumar!
+
+<h1>Hello, Hemanth!</h1>
+
+JQuery:
+$(h1).text("Hello, Kumar!");
+-> it replaces all the text with new text.
+
+React:
+-> In react uses virtual DOM and it is a light weight copy of DOM.
+-> React doesn't immediately change the actual DOM instead, it updates the virtual one first.
+-> When state or props change in a React component
+-> React re-renders that component which means it creates a new Virtual DOM tree based on the new data.
+-> React then compares the new Virtual DOM with the previous one (called diffing).
+-> It figures out the minimal number of real DOM changes needed.
+-> React updates only the changed parts in the real DOM.
+-> This process is efficient and prevents unnecessary DOM manipulation.
+
+Example:
+    function Counter() {
+        const [count, setCount] = React.useState(0);
+
+        return (
+            <div>
+            <p>You clicked {count} times</p>
+            <button onClick={() => setCount(count + 1)}>
+                Click me
+            </button>
+            </div>
+        );
+    }
+
+-> Initially React renders the <p> tag with 0.
+-> If we click the button setCount(count + 1) is called.
+
+React:
+    -> Updates the state.
+    -> Re-renders the component in the Virtual DOM.
+    -> Compares the new Virtual DOM with the old one.
+    -> Finds that only the <p> text has changed.
+    -> Updates just that part of the real DOM.

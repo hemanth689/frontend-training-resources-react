@@ -1,0 +1,85 @@
+-> JSX stands for JavaScript XML. It allows us to write HTML in React.
+-> It makes it easier to write and add HTML in React.
+-> we can create elements and place them in DOM without any createElement() or appendChild() methods.
+-> JSX converts HTML tags into react elements.
+
+Using JSX:
+
+    import React from 'react';
+    import ReactDOM from 'react-dom/client';
+
+    const myElement = <h1>I Love JSX!</h1>;
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(myElement);
+
+Without JSX:
+
+    import React from 'react';
+    import ReactDOM from 'react-dom/client';
+
+    const myElement = React.createElement('h1', {}, 'I do not use JSX!');
+
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(myElement)
+
+-> In this case we should have html file containing one <div> with id root.
+-> By using JSX we can write expressions inside curly brackets - {}.
+ex: const myElement = <h1>React is {5 + 5} times better with JSX</h1>;
+
+-> Generally, we will write html code inside .jsx file used in react.
+-> But browsers don’t understand JSX, they only understand plain JavaScript.
+-> we can’t use .jsx files directly in a <script> tag like this, it will give an error.
+<script src="index.jsx" type="module"></script> <!-- won't work -->
+-> we have two options to use JSX:
+
+1. Use Babel in the Browser
+    -> Inside html file we can load babel in <script> tag and write jsx code inside like
+    <script type="text/babel">
+        //jsx code
+    </script>
+    -> used for practice or demo examples only.
+
+2. Use Babel Tool
+    -> Write code in index.jsx file.
+    -> use Babel tool to convert JSX into normal JavaScript.
+    -> The browser loads the index.js file which is compiled file.
+    <script src="index.js" type="module"></script> <!-- compiled file -->
+
+Syntax:
+    React.createElement(
+    type,         // HTML tag or React component
+    props,        // Attributes or properties (can be null)
+    ...children   // Child elements or text
+    );
+
+Example1: 
+    <h1 className="greeting">Hello, world!</h1>    (JSX format)
+-> Babel will convert it into normal JS like below.
+    React.createElement(
+        'h1',                               
+        { className: 'greeting' },           
+        'Hello, world!'                      
+    );
+
+Example2:
+    <div>
+    <h1>Hello</h1>
+    <p>Welcome to React!</p>
+    </div>
+
+    React.createElement(
+        'div',
+        null,
+        React.createElement('h1', null, 'Hello'),
+        React.createElement('p', null, 'Welcome to React!')
+    );
+
+-> In JSX we can write multi-line html by wrapping with parantheses ().
+-> Use fragments to wrap multiple lines to prevent unnecessarily adding extra nodes.
+-> fragment looks like an empty html tag. <></>
+-> If we like to write two <p> tags then we should put them inside parent tag like <div>.
+-> JSX will throw an error if HTMl code is not correct or misses parent element.
+-> In JS we use class attribute for class names but here in jsx we use className.
+-> React supports if statements but not inside JSX.
+-> So we use ternary expression instead if statements.

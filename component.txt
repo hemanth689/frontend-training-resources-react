@@ -1,0 +1,35 @@
+-> Components are like functions that return HTML elements.
+-> A component in React is like a building block of our web page.
+-> The components are like small, reusable pieces of UI.
+-> Each component is a JavaScript function (or class), returns some JSX (HTML-like code).
+-> It can be reused anywhere on the page.
+
+Example:
+function Welcome() {
+  return <h1>Hello, React!</h1>;
+}
+-> Welcome is a component, and It returns JSX (<h1>Hello, React!</h1>).
+-> we can use it anywhere like below:
+function App() {
+  return (
+    <div>
+      <Welcome />
+    </div>
+  );
+}
+
+Benefits:
+-> Reuse code       -   Use the same component in multiple places.
+-> Organize code    -   Break large UIs into smaller, manageable parts.
+-> Maintain easily  -   Change one component without affecting others.
+
+Types of Components:
+-> There are two main types of components:
+    Functional Components
+    Class Components
+    Presentational Components
+    Container Components
+    Higher Order Components
+    Pure Components
+    Memoized Components
+

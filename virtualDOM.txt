@@ -1,0 +1,26 @@
+-> React uses a Virtual DOM to optimize UI rendering.
+-> It operates by creating an in-memory virtual DOM rather than directly manipulating the browser's DOM.
+-> It performs necessary manipulations within this virtual representation,
+   before applying changes to the actual browser DOM.
+
+Process:
+-> Actual DOM and Virtual DOM
+    -> Initially, there is an Actual DOM(Real DOM) containing a div with two child elements like h1 and h2.
+    -> React maintains a previous Virtual DOM (light weight copy of DOM) to track the UI state before any updates.
+
+-> Detecting Changes
+    -> When a change occurs (e.g., adding a new h3 element), React generates a New Virtual DOM.
+    -> React compares the previous Virtual DOM with the New Virtual DOM. (diffing)
+
+-> Efficient DOM Update
+    -> React identifies the differences (in this case, the new h3 element).
+    -> Instead of updating the entire DOM, 
+    -> React updates only the changed part in the New Actual DOM, making the update process more efficient.(reconciliation)
+
+Example:
+let's assume we change a number from 0 to 1 in a counter component:
+
+    -> React re-renders that component virtually.
+    -> It notices only one text node changed.
+    -> It updates just that part in the actual DOM.
+
