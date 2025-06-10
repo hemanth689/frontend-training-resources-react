@@ -1,0 +1,28 @@
+-> what is predefined variable in react and javascript?
+These are the properties of global object.
+
+Javascript predefined Variables:
+undefined       -       represents a variable that has not been assigned a value.
+NaN             -       represents "Not-a-Number," a special numeric value.
+Infinity        -       represents positive infinity.
+null            -       represents the intentional absence of any object value.
+window          -       gloabl object for browsers, we can access window.alert(), etc.
+document        -       represents HTML document.
+console         -       used for debugging like console.log(), console.error(), etc.
+parseInt()      -       A function for converting strings to integers.
+parseFloat()    -       A function for converting strings to floating-point numbers.
+localStorage    -       stores key-value pairs in browser storage.
+sessionStorage  -       similar to localStorage but clears when the page session ends.
+setTimeOut      -       schedule functions to run late.
+setInterval     -       schedule functions to run repeatedly.
+Math            -       Math operations like Math.random(), Math.floor().
+JSON            -       used to parse or stringify JSON.
+
+-> There are no predefined Variables in React, only predefined hooks are there
+useState()      -       Declare and manage state in functional components
+useEffect()	    -       Run side effects (API calls, subscriptions, etc.)
+useContext()	-       Share global data without passing props manually
+
+imported variables:
+React	        -       Needed for JSX transformation (older versions)
+ReactDOM	    -       Used to render components into the DOM
