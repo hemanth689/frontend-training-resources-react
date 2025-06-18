@@ -1,0 +1,73 @@
+-> Three ways to create react project
+1. using CRA (creat-react-app)
+2. using Vite.
+3. using Next.js
+
+1. create-react-app(CRA):
+-> This is a official template (old way) and simple to create.
+-> But it is slower builds and react team recommends other tools.
+-> It can useful for basic react project.
+commands
+create : npx create-react-app project_name.
+run    : npm start
+
+2. Vite (modern):
+-> It is very fast and dev server.
+-> It gives better performance than CRA and easy to configure.
+-> But it needs slightly more setup than CRA.
+-> This is the best choice for most of the peoples today.
+commands
+create                  :    npm create vite@latest project_name -- --template react
+install dependencies    :    npm install
+start the server        :    npm run dev
+
+3. Next.js (fullstack framework):
+-> It gives built-in routing, server-side rendering.
+-> It is great for large apps.
+-> But it is more complex.
+-> use this if we are building a production ready app, want SEO or build full-stack with react.
+
+
+How it works?
+
+create-react-app (CRA)
+
+-> Supports both .js and .jsx with JSX code inside.
+-> It automatically compiles JSX into JS using Babel/Webpack.
+-> we never include scripts like <script src="App.jsx"> manually.
+-> public/index.html — the basic HTML page that browsers load. It uses div container to render.
+-> src/App.jsx (or .js) — our React component code written with JSX.
+-> src/index.js — the entry point that tells React to render <App /> into the page.
+
+what happens when we run npm start?
+-> CRA uses Webpack + Babel behind the scenes.
+-> It takes our React code (with JSX) and transforms it into regular JavaScript that browser understands.
+-> It bundles all our code and dependencies into a few JavaScript files.
+-> CRA automatically injects a <script> tag for this JavaScript bundle into the index.html file.
+-> So when we open http://localhost:3000 (default port), the browser loads index.html + the compiled JavaScript.
+
+
+Vite
+
+-> Supports .js and .jsx out of the box using esbuild (much faster than CRA).
+-> we can use .jsx or .js with JSX code inside.
+-> It uses a simple index.html in the root as part of the app.
+-> It loads with <script type="module" src="/src/main.jsx"> (Vite compiles it behind the scenes).
+-> Vite sets up with fast environments like Native ES modules, index.html in root.
+-> And automatic JSX handling via esbuild which is very fast JSX into JS compilation.
+-> we should manually add <script type="module" src="main.jsx"> for compilation.
+
+what happens when we run npm run dev?
+-> It starts a local server  (http://localhost:5173).
+-> The root index.html file is served as the entry point. And it has <script> specifies main.jsx.
+-> Compiles JSX from main.jsx into JS (esbuild).
+-> Mounts React app to div container with id root.
+-> Watches for changes (HMR).
+
+Hot Module Replacement (HMR):
+-> Vite detects the change.
+-> It only recompiles the changed file, not the whole app.
+-> The browser updates instantly, without a full reload.
+-> This is super fast becuase it uses esbuild and no big webpack-style building needed.
+
+
