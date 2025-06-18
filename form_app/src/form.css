@@ -1,0 +1,66 @@
+form {
+    margin-top: 20px;
+    border-radius: 5px;
+    border: 2px solid gray;
+    width: 600px;
+    padding-left: 50px;
+    margin-left: 500px;
+    background-color: whitesmoke;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: blue;
+}
+
+label {
+    font-size: 20px;
+}
+
+input, select {
+    width: 200px;
+    height: 20px;
+    border-radius: 5px;
+}
+
+label, input{
+    margin-left: 15px;
+}
+
+button{
+    width: 100px;
+    height: 40px;
+}
+
+button[type="submit"]{
+    background-color: rgb(110, 110, 205);
+    border-radius: 5px;
+    cursor: pointer;
+}
+button[type="reset"]{
+    background-color: rgb(237, 107, 107);
+    margin-left: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+td{
+    padding-top: 10px;
+    padding-bottom: 5px;
+}
+
+select.state{
+    height: 30px;
+    margin-left: 60px;
+}
+
+select.country{
+    height: 30px;
+    margin-left: 35px;
+}
+
+input[type="radio"], input[type="checkbox"]{
+    width: 50px;
+}

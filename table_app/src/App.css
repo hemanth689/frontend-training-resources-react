@@ -1,0 +1,77 @@
+table,
+tr,
+td,
+th {
+  border-collapse: collapse;
+  border: 2px solid black;
+  height: 40px;
+}
+
+table {
+  width: 70%;
+  text-align: center;
+  margin-left: 250px;
+  margin-bottom: 50px;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(224, 182, 104);
+}
+
+th,
+td {
+  font-size: larger;
+}
+
+.table1 tr:nth-child(even) {
+  background-color: rgb(231, 114, 114);
+}
+
+.table2 td:nth-child(even),
+.table2 th:nth-child(even) {
+  background-color: rgb(112, 112, 241);
+}
+
+.table3 tr:nth-child(even) {
+  background-color: rgb(231, 114, 114);
+}
+
+.table3 td:nth-child(even),
+.table3 th:nth-child(even) {
+  background-color: rgb(112, 112, 241);
+}
+
+.table4 th,
+.table4 td,
+.table4 tr {
+  border: 5px dotted rgb(34, 13, 197);
+}
+
+.table4 th:hover,
+.table4 td:hover,
+.table4 tr:hover {
+  background-color: violet;
+}
+
+.table5 th,
+.table5 td,
+.table5 tr {
+  border-bottom: 9px solid blue;
+  border-top: 9px solid red;
+  border-left: 9px solid red;
+  border-right: 9px solid red;
+}
+
+.table5 th:hover,
+.table5 td:hover,
+.table5 tr:hover {
+  background-color: rgb(14, 229, 14);
+}
+
+.table6 th:nth-child(3):hover,
+.table6 td:nth-child(3):hover,
+.table6 th:nth-child(2):hover,
+.table6 td:nth-child(4):hover {
+  background-color: red
+}

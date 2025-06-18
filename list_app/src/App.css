@@ -1,0 +1,20 @@
+.container {
+  display: flex;
+  /* create space between div's */
+  gap: 20px;
+  /* makes all div's in center */
+  justify-content: center;
+}
+
+/* It will apply this style for immediate childs div's of .container */
+.container>div {
+  padding: 10px 20px;
+  background-color: rgb(175, 249, 177);
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: violet;
+}
