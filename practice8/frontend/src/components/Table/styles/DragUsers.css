@@ -1,0 +1,18 @@
+.table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.table th,
+.table td {
+    border: 1px solid black;
+    text-align: center;
+    padding: 8px;
+}
+
+.table-row {
+    border-bottom: 1px solid #ddd;
+    background-color: #fff;
+    transition: transform 200ms ease;
+}
